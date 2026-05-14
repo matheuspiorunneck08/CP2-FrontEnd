@@ -9,7 +9,7 @@ RM: [RM_COLEGA_3]        NOME: [NOME_COLEGA_3]
 
 --------------------------------------------------
 LINK GITHUB PAGES:
-https://[SEU_USUARIO].github.io/cp2/
+https://matheuspiorunneck08.github.io/cp2/
 
 --------------------------------------------------
 TEMA: Restaurante Japonês — Sakura Japonês
