@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cardápio completo do Sakura Japonês — sushi, sashimi, temaki, ramen e muito mais." />
+  <title>Portfólio — Sakura Japonês</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../src/css/estilo.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Navegação principal">
+    <a href="../index.html" class="logo" aria-label="Sakura Japonês">🌸 Sakura <span>Japonês</span></a>
+    <ul class="nav-links" role="list">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="portfolio.html" class="active" aria-current="page">Portfólio</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <header class="page-hero" aria-labelledby="port-titulo">
+    <span class="secao-tag">Nosso Cardápio</span>
+    <h1 class="secao-titulo" id="port-titulo">Explore Nosso <span class="dourado">Portfólio</span></h1>
+    <p class="secao-desc" style="max-width:550px;margin:1rem auto 0;color:var(--cinza);">
+      Pratos tradicionais e criações autorais — do clássico ao contemporâneo, sempre com ingredientes frescos.
+    </p>
+  </header>
+
+  <main>
+    <!-- FILTROS -->
+    <div class="filtros" role="group" aria-label="Filtrar pratos por categoria">
+      <button class="btn-filtro ativo" data-filtro="todos">Todos</button>
+      <button class="btn-filtro" data-filtro="sushi">Sushi & Sashimi</button>
+      <button class="btn-filtro" data-filtro="temaki">Temaki</button>
+      <button class="btn-filtro" data-filtro="sopas">Sopas</button>
+      <button class="btn-filtro" data-filtro="bebidas">Bebidas</button>
+      <button class="btn-filtro" data-filtro="sobremesas">Sobremesas</button>
+    </div>
+
+    <!-- CARDS CARDÁPIO -->
+    <section class="portfolio-grid" aria-label="Itens do cardápio">
+
+      <article class="portfolio-card" data-categoria="sushi" aria-label="Combinado Premium 30 peças">
+        <div class="card-emoji" role="img" aria-label="Combinado">🍱</div>
+        <div class="card-body">
+          <span class="badge-promo">Promoção</span>
+          <h2 class="card-titulo">Combinado Premium 30 peças</h2>
+          <p class="card-desc">Salmão, atum, camarão, vieira, cream cheese. Ideal para dois.</p>
+          <div class="card-preco">
+            <div>
+              <span class="preco-valor">R$ 89,90</span>
+              <span class="preco-anterior">R$ 110,00</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="sushi" aria-label="Sashimi de Atum">
+        <div class="card-emoji" role="img" aria-label="Sashimi">🐟</div>
+        <div class="card-body">
+          <h2 class="card-titulo">Sashimi de Atum — 10 fatias</h2>
+          <p class="card-desc">Atum bluefin fresco, cortado na hora, acompanha shoyu especial e wasabi.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 68,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="sushi" aria-label="Uramaki Spicy Salmon">
+        <div class="card-emoji" role="img" aria-label="Uramaki">🍣</div>
+        <div class="card-body">
+          <span class="badge-promo">Novo</span>
+          <h2 class="card-titulo">Uramaki Spicy Salmon (8 unid.)</h2>
+          <p class="card-desc">Salmão picante, pepino, avocado, gergelim e tobiko. Uma explosão de sabor.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 38,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="temaki" aria-label="Temaki Salmão Skin">
+        <div class="card-emoji" role="img" aria-label="Temaki">🌯</div>
+        <div class="card-body">
+          <span class="badge-promo">Favorito</span>
+          <h2 class="card-titulo">Temaki Salmão Skin</h2>
+          <p class="card-desc">Cone crocante, salmão grelhado, cream cheese, cebolinha e pele crocante.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 28,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="temaki" aria-label="Temaki Philadelphia">
+        <div class="card-emoji" role="img" aria-label="Temaki Philadelphia">🥐</div>
+        <div class="card-body">
+          <h2 class="card-titulo">Temaki Philadelphia</h2>
+          <p class="card-desc">Salmão, cream cheese, pepino e alface americana no cone crocante de nori.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 24,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="temaki" aria-label="Temaki Camarão Empanado">
+        <div class="card-emoji" role="img" aria-label="Temaki Camarão">🍤</div>
+        <div class="card-body">
+          <h2 class="card-titulo">Temaki Camarão Empanado</h2>
+          <p class="card-desc">Camarão empanado crocante, molho tariyaki, alface e maionese japonesa.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 30,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="sopas" aria-label="Ramen Tonkotsu">
+        <div class="card-emoji" role="img" aria-label="Ramen">🍜</div>
+        <div class="card-body">
+          <span class="badge-promo">Chef's Choice</span>
+          <h2 class="card-titulo">Ramen Tonkotsu Especial</h2>
+          <p class="card-desc">Caldo cremoso 12h, chashu, ovo marinado, nori, broto de bambu e negi.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 52,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="sopas" aria-label="Miso Soup">
+        <div class="card-emoji" role="img" aria-label="Missoshiru">🥣</div>
+        <div class="card-body">
+          <h2 class="card-titulo">Missoshiru Tradicional</h2>
+          <p class="card-desc">Sopa de missô com tofu, wakame e ceboulinha — receita da vó Hanako.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 16,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="bebidas" aria-label="Sake Premium">
+        <div class="card-emoji" role="img" aria-label="Sake">🍶</div>
+        <div class="card-body">
+          <h2 class="card-titulo">Sake Premium — Dassai 39</h2>
+          <p class="card-desc">Sake junmai daiginjo importado diretamente da Prefeitura de Yamaguchi.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 85,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="bebidas" aria-label="Chá Verde">
+        <div class="card-emoji" role="img" aria-label="Chá Verde">🍵</div>
+        <div class="card-body">
+          <h2 class="card-titulo">Chá Verde Matcha</h2>
+          <p class="card-desc">Matcha ceremonial servido quente ou gelado com leite de aveia ou integral.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 18,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="sobremesas" aria-label="Mochi">
+        <div class="card-emoji" role="img" aria-label="Mochi">🍡</div>
+        <div class="card-body">
+          <span class="badge-promo">Novo</span>
+          <h2 class="card-titulo">Mochi Artesanal (3 unid.)</h2>
+          <p class="card-desc">Bolinho de arroz glutinoso recheado: morango, matcha e doce de leite.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 22,00</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="portfolio-card" data-categoria="sobremesas" aria-label="Sorvete Mochi">
+        <div class="card-emoji" role="img" aria-label="Sorvete">🍦</div>
+        <div class="card-body">
+          <h2 class="card-titulo">Sorvete de Matcha</h2>
+          <p class="card-desc">Sorvete artesanal de matcha com cobertura de chocolate branco e crispies.</p>
+          <div class="card-preco">
+            <span class="preco-valor">R$ 19,00</span>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- TABELA DE PREÇOS / PLANOS -->
+    <section class="tabela-secao" aria-labelledby="planos-titulo">
+      <div class="tabela-container">
+        <div class="secao-header reveal">
+          <span class="secao-tag">Experiências</span>
+          <h2 class="secao-titulo" id="planos-titulo">Escolha Seu <span class="dourado">Menu Degustação</span></h2>
+          <p class="secao-desc">Experiências completas para grupos, com bebidas e serviço exclusivo incluídos.</p>
+          <div class="divider" aria-hidden="true"></div>
+        </div>
+
+        <div class="planos-grid">
+          <article class="plano-card reveal" aria-label="Plano Básico">
+            <p class="plano-nome">Sakura Essencial</p>
+            <p class="plano-preco"><sup>R$</sup>89</p>
+            <p class="plano-periodo">por pessoa</p>
+            <ul class="plano-itens">
+              <li>Entrada: Gyoza (6 unid.)</li>
+              <li>20 peças de sushi variado</li>
+              <li>1 missoshiru</li>
+              <li>Chá verde incluso</li>
+              <li class="off">Sake selecionado</li>
+              <li class="off">Sobremesa exclusiva</li>
+              <li class="off">Serviço de sommelier</li>
+            </ul>
+            <a href="contato.html" class="btn-secundario" style="display:block;text-align:center;">Reservar</a>
+          </article>
+
+          <article class="plano-card destaque reveal" aria-label="Plano Recomendado">
+            <span class="plano-badge">⭐ Mais Escolhido</span>
+            <p class="plano-nome">Sakura Premium</p>
+            <p class="plano-preco"><sup>R$</sup>149</p>
+            <p class="plano-periodo">por pessoa</p>
+            <ul class="plano-itens">
+              <li>Entrada: Edamame + Gyoza</li>
+              <li>35 peças de sushi premium</li>
+              <li>Ramen Tonkotsu</li>
+              <li>Sake nacional incluso</li>
+              <li>Chá verde e água</li>
+              <li>Mochi de sobremesa</li>
+              <li class="off">Serviço de sommelier</li>
+            </ul>
+            <a href="contato.html" class="btn-primario" style="display:block;text-align:center;">Reservar</a>
+          </article>
+
+          <article class="plano-card reveal" aria-label="Plano Omakase">
+            <p class="plano-nome">Omakase Chef</p>
+            <p class="plano-preco"><sup>R$</sup>249</p>
+            <p class="plano-periodo">por pessoa</p>
+            <ul class="plano-itens">
+              <li>7 entradas exclusivas</li>
+              <li>50 peças selecionadas pelo chef</li>
+              <li>Ramen + pratos quentes</li>
+              <li>Sake importado premium</li>
+              <li>Sobremesa exclusiva</li>
+              <li>Serviço de sommelier</li>
+              <li>Certificado de experiência</li>
+            </ul>
+            <a href="contato.html" class="btn-secundario" style="display:block;text-align:center;">Reservar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo">🌸 Sakura <span>Japonês</span></a>
+        <p>Autêntica culinária japonesa preparada com amor e respeito à tradição.</p>
+        <div class="redes-sociais">
+          <a href="#" class="rede-link" aria-label="Instagram">📷</a>
+          <a href="#" class="rede-link" aria-label="Facebook">📘</a>
+          <a href="#" class="rede-link" aria-label="WhatsApp">💬</a>
+          <a href="#" class="rede-link" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-titulo">Navegação</h3>
+        <ul class="footer-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="portfolio.html">Portfólio</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-titulo">Cardápio</h3>
+        <ul class="footer-links">
+          <li><a href="#">Sushi & Sashimi</a></li>
+          <li><a href="#">Temaki</a></li>
+          <li><a href="#">Ramen & Sopas</a></li>
+          <li><a href="#">Bebidas</a></li>
+          <li><a href="#">Sobremesas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-titulo">Contato</h3>
+        <div class="footer-contato-info">
+          <div class="footer-contato-item"><span>📍</span><span>R. das Cerejeiras, 450 — Liberdade, SP</span></div>
+          <div class="footer-contato-item"><span>📞</span><span>(11) 3456-7890</span></div>
+          <div class="footer-contato-item"><span>📧</span><span>contato@sakurajaponês.com.br</span></div>
+          <div class="footer-contato-item"><span>🕐</span><span>Ter-Dom: 12h–15h | 18h–23h</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2025 Sakura Japonês. Feito com <span>❤</span> em São Paulo.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../src/js/script.js"></script>
+</body>
+</html>

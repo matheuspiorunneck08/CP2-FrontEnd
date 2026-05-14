@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sakura Japonês — Autêntica culinária japonesa no coração da cidade. Sushi, sashimi, temaki e muito mais." />
+  <title>Sakura Japonês — Restaurante Autêntico</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/css/estilo.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Navegação principal">
+    <a href="index.html" class="logo" aria-label="Sakura Japonês - Página inicial">
+      🌸 Sakura <span>Japonês</span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+      <li><a href="pages/portfolio.html">Portfólio</a></li>
+      <li><a href="pages/sobre.html">Sobre</a></li>
+      <li><a href="pages/contato.html">Contato</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home" aria-label="Seção principal">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-particles" aria-hidden="true"></div>
+    <div class="hero-content">
+      <span class="hero-tag">🍣 Desde 2005 em São Paulo</span>
+      <h1 class="hero-titulo">
+        A Arte do
+        <span class="destaque">Japão</span>
+        no Seu Paladar
+      </h1>
+      <p class="hero-sub">Ingredientes frescos importados diretamente do Japão, preparados por chefs especializados em técnicas milenares.</p>
+      <div class="hero-btns">
+        <a href="pages/portfolio.html" class="btn-primario">Ver Cardápio</a>
+        <a href="pages/contato.html" class="btn-secundario">Reservar Mesa</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <a href="#destaques">
+        <div class="seta-scroll"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- DESTAQUES -->
+  <main>
+    <section class="destaques" id="destaques" aria-labelledby="dest-titulo">
+      <div class="secao-header reveal">
+        <span class="secao-tag">Mais Pedidos</span>
+        <h2 class="secao-titulo" id="dest-titulo">Pratos em <span class="dourado">Destaque</span></h2>
+        <p class="secao-desc">Os favoritos da nossa clientela, feitos com ingredientes frescos todos os dias.</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card reveal">
+          <div class="card-img" role="img" aria-label="Sushi Premium">🍱</div>
+          <div class="card-body">
+            <span class="card-tag">Combinado</span>
+            <h3 class="card-titulo">Combinado Premium 30 peças</h3>
+            <p class="card-desc">30 peças selecionadas com salmão, atum, camarão e cream cheese. Perfeito para dois.</p>
+            <div class="card-preco">
+              <div>
+                <span class="preco-valor">R$ 89,90</span>
+                <span class="preco-anterior">R$ 110,00</span>
+              </div>
+              <a href="pages/portfolio.html" class="btn-card">Ver mais</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-img" role="img" aria-label="Ramen">🍜</div>
+          <div class="card-body">
+            <span class="card-tag">Sopas</span>
+            <h3 class="card-titulo">Ramen Tonkotsu Especial</h3>
+            <p class="card-desc">Caldo cremoso de osso de porco, 12h de preparo, chashu, ovo marinado e nori.</p>
+            <div class="card-preco">
+              <div>
+                <span class="preco-valor">R$ 52,00</span>
+              </div>
+              <a href="pages/portfolio.html" class="btn-card">Ver mais</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-img" role="img" aria-label="Temaki">🌮</div>
+          <div class="card-body">
+            <span class="card-tag">Temaki</span>
+            <h3 class="card-titulo">Temaki Salmão Skin</h3>
+            <p class="card-desc">Cone crocante com salmão grelhado, cream cheese, cebolinha e pele crocante de salmão.</p>
+            <div class="card-preco">
+              <div>
+                <span class="preco-valor">R$ 28,00</span>
+              </div>
+              <a href="pages/portfolio.html" class="btn-card">Ver mais</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BANNER QUOTE -->
+    <section class="banner-paralax" aria-label="Filosofia do restaurante">
+      <blockquote>
+        "Comer bem não é um luxo — é uma <em style="color:var(--vermelho-hover)">arte</em> que nutre corpo e alma."
+      </blockquote>
+      <cite>— Chef Kenji Murakami, fundador do Sakura</cite>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="numeros" aria-labelledby="nums-titulo">
+      <div class="secao-header reveal">
+        <span class="secao-tag">Nossos Números</span>
+        <h2 class="secao-titulo" id="nums-titulo">Qualidade que <span class="dourado">Fala</span></h2>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <div class="numeros-grid">
+        <div class="numero-item reveal">
+          <span class="numero-valor" data-alvo="20" data-sufixo="+ anos">0</span>
+          <span class="numero-label">De experiência</span>
+        </div>
+        <div class="numero-item reveal">
+          <span class="numero-valor" data-alvo="150" data-sufixo="+">0</span>
+          <span class="numero-label">Pratos no cardápio</span>
+        </div>
+        <div class="numero-item reveal">
+          <span class="numero-valor" data-alvo="50000" data-sufixo="+">0</span>
+          <span class="numero-label">Clientes satisfeitos</span>
+        </div>
+        <div class="numero-item reveal">
+          <span class="numero-valor" data-alvo="4" data-sufixo=" chefs">0</span>
+          <span class="numero-label">Treinados no Japão</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section style="padding: 5rem 2rem; text-align: center;" aria-labelledby="cta-titulo">
+      <div class="reveal">
+        <span class="secao-tag">Reserve Agora</span>
+        <h2 class="secao-titulo" id="cta-titulo" style="margin-bottom: 1rem;">Venha Nos <span class="dourado">Visitar</span></h2>
+        <p style="color: var(--cinza); margin-bottom: 2rem; max-width: 480px; margin-left: auto; margin-right: auto;">
+          Mesas disponíveis de terça a domingo. Reserve com antecedência e garanta sua experiência gastronômica.
+        </p>
+        <a href="pages/contato.html" class="btn-primario" style="font-size: 1.05rem; padding: 1rem 2.5rem;">Fazer Reserva</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">🌸 Sakura <span>Japonês</span></a>
+        <p>Autêntica culinária japonesa preparada com amor e respeito à tradição. Ingredientes frescos, técnicas milenares.</p>
+        <div class="redes-sociais">
+          <a href="#" class="rede-link" aria-label="Instagram" title="Instagram">📷</a>
+          <a href="#" class="rede-link" aria-label="Facebook" title="Facebook">📘</a>
+          <a href="#" class="rede-link" aria-label="WhatsApp" title="WhatsApp">💬</a>
+          <a href="#" class="rede-link" aria-label="TikTok" title="TikTok">🎵</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-titulo">Navegação</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/portfolio.html">Portfólio</a></li>
+          <li><a href="pages/sobre.html">Sobre</a></li>
+          <li><a href="pages/contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-titulo">Cardápio</h3>
+        <ul class="footer-links">
+          <li><a href="pages/portfolio.html#sushi">Sushi & Sashimi</a></li>
+          <li><a href="pages/portfolio.html#temaki">Temaki</a></li>
+          <li><a href="pages/portfolio.html#sopas">Ramen & Sopas</a></li>
+          <li><a href="pages/portfolio.html#bebidas">Bebidas</a></li>
+          <li><a href="pages/portfolio.html#sobremesas">Sobremesas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-titulo">Contato</h3>
+        <div class="footer-contato-info">
+          <div class="footer-contato-item">
+            <span>📍</span>
+            <span>R. das Cerejeiras, 450 — Liberdade, SP</span>
+          </div>
+          <div class="footer-contato-item">
+            <span>📞</span>
+            <span>(11) 3456-7890</span>
+          </div>
+          <div class="footer-contato-item">
+            <span>📧</span>
+            <span>contato@sakurajaponês.com.br</span>
+          </div>
+          <div class="footer-contato-item">
+            <span>🕐</span>
+            <span>Ter-Dom: 12h–15h | 18h–23h</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        &copy; 2025 Sakura Japonês. Feito com <span>❤</span> em São Paulo.
+      </p>
+      <div class="footer-bottom-links">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">Acessibilidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/js/script.js"></script>
+</body>
+</html>
