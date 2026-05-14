@@ -322,4 +322,13 @@ footer a:hover {
   .hero p {
     font-size: 1rem;
   }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
 }
