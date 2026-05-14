@@ -1148,6 +1148,52 @@ footer {
   transform: translateY(0);
 }
 
+/* ===== TOOLTIP ===== */
+[title] { position: relative; }
+
+/* ===== LOADING SKELETON ===== */
+.skeleton {
+  background: linear-gradient(90deg, #1a1a2e 25%, #16213e 50%, #1a1a2e 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--raio);
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ===== HIGHLIGHT TAG ===== */
+mark {
+  background: rgba(212, 175, 55, 0.2);
+  color: var(--dourado);
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+/* ===== FOCUS ACESSIBILIDADE ===== */
+:focus-visible {
+  outline: 2px solid var(--dourado);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ===== SCROLLBAR CUSTOM ===== */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--preto); }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--vermelho), var(--dourado));
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--dourado); }
+
+/* ===== SELEÇÃO DE TEXTO ===== */
+::selection {
+  background: rgba(212, 175, 55, 0.3);
+  color: var(--branco);
+}
+
 /* ===== RESPONSIVO ===== */
 @media (max-width: 1024px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
