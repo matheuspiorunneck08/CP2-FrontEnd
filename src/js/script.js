@@ -146,6 +146,38 @@ form?.addEventListener('submit', (e) => {
   }, 1500);
 });
 
+// ===== BARRA DE PROGRESSO DE SCROLL =====
+const progressBar = document.createElement('div');
+progressBar.id = 'scroll-progress';
+progressBar.style.cssText = 'position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#c0392b,#d4af37);z-index:9999;width:0%;transition:width 0.1s linear;';
+document.body.prepend(progressBar);
+
+window.addEventListener('scroll', () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+  progressBar.style.width = pct + '%';
+});
+
+// ===== BOTÃO VOLTAR AO TOPO =====
+const btnTopo = document.createElement('button');
+btnTopo.innerHTML = '↑';
+btnTopo.setAttribute('aria-label', 'Voltar ao topo');
+btnTopo.style.cssText = 'position:fixed;bottom:2rem;right:2rem;width:46px;height:46px;background:#c0392b;color:#fff;border:none;border-radius:50%;font-size:1.3rem;cursor:pointer;z-index:999;opacity:0;transform:translateY(20px);transition:all 0.3s ease;';
+document.body.appendChild(btnTopo);
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 400) {
+    btnTopo.style.opacity = '1';
+    btnTopo.style.transform = 'translateY(0)';
+  } else {
+    btnTopo.style.opacity = '0';
+    btnTopo.style.transform = 'translateY(20px)';
+  }
+});
+
+btnTopo.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
 // ===== SMOOTH SCROLL para ancora =====
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', e => {
