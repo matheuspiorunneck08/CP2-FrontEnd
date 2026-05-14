@@ -3,294 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Entre em contato com o Sakura Japonês — reservas, dúvidas e feedback." />
-  <meta property="og:title" content="Contato — Sakura Japonês" />
-  <meta property="og:description" content="Reserve sua mesa ou envie uma mensagem. Respondemos em até 24 horas." />
-  <meta name="theme-color" content="#d4af37" />
-  <title>Contato — Sakura Japonês</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <title>Contato - Sakura Sushi</title>
   <link rel="stylesheet" href="../src/css/estilo.css" />
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <nav class="navbar" role="navigation" aria-label="Navegação principal">
-    <a href="../index.html" class="logo" aria-label="Sakura Japonês">🌸 Sakura <span>Japonês</span></a>
-    <ul class="nav-links" role="list">
-      <li><a href="../index.html">Home</a></li>
-      <li><a href="portfolio.html">Portfólio</a></li>
-      <li><a href="sobre.html">Sobre</a></li>
-      <li><a href="contato.html" class="active" aria-current="page">Contato</a></li>
-    </ul>
-    <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-
-  <!-- PAGE HERO -->
-  <header class="page-hero" aria-labelledby="cont-titulo-principal">
-    <span class="secao-tag">Fale Conosco</span>
-    <h1 class="secao-titulo" id="cont-titulo-principal">Entre em <span class="dourado">Contato</span></h1>
-    <p class="secao-desc" style="max-width:500px;margin:1rem auto 0;color:var(--cinza);">
-      Reservas, eventos, parcerias ou só um olá — estamos aqui. Respondemos em até 24 horas.
-    </p>
+  <header>
+    <nav>
+      <a class="logo" href="../index.html">🌸 Sakura Sushi</a>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html" class="ativo">Contato</a></li>
+      </ul>
+    </nav>
   </header>
 
   <main>
-    <!-- CONTATO GRID -->
-    <section class="contato-secao" aria-labelledby="form-titulo">
-      <div class="contato-grid">
+    <section>
+      <h2>Entre em Contato</h2>
+      <form class="form-contato" id="form-contato" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
 
-        <!-- INFO -->
-        <aside aria-label="Informações de contato">
-          <h2 class="contato-info" style="font-family: var(--font-titulo); font-size: 1.5rem; color: var(--dourado); margin-bottom: 1rem;" id="form-titulo">
-            Como nos encontrar
-          </h2>
-          <p style="color: var(--cinza); margin-bottom: 2rem; line-height: 1.8;">
-            Venha nos visitar ou entre em contato pelos canais abaixo. Adoramos receber clientes antigos e novos amigos do Japão.
-          </p>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com" required />
 
-          <div class="info-item reveal">
-            <div class="info-icone" aria-hidden="true">📍</div>
-            <div>
-              <p class="info-label">Endereço</p>
-              <p class="info-valor">R. das Cerejeiras, 450 — Liberdade, São Paulo – SP, 01519-000</p>
-            </div>
-          </div>
+        <label for="descricao">Mensagem</label>
+        <textarea id="descricao" name="descricao" placeholder="Escreva sua mensagem, reserva ou dúvida..." required></textarea>
 
-          <div class="info-item reveal">
-            <div class="info-icone" aria-hidden="true">📞</div>
-            <div>
-              <p class="info-label">Telefone</p>
-              <p class="info-valor">(11) 3456-7890</p>
-            </div>
-          </div>
-
-          <div class="info-item reveal">
-            <div class="info-icone" aria-hidden="true">📱</div>
-            <div>
-              <p class="info-label">WhatsApp</p>
-              <p class="info-valor">(11) 9 8765-4321</p>
-            </div>
-          </div>
-
-          <div class="info-item reveal">
-            <div class="info-icone" aria-hidden="true">📧</div>
-            <div>
-              <p class="info-label">E-mail</p>
-              <p class="info-valor">contato@sakurajaponês.com.br</p>
-            </div>
-          </div>
-
-          <div class="info-item reveal">
-            <div class="info-icone" aria-hidden="true">🕐</div>
-            <div>
-              <p class="info-label">Horário de Funcionamento</p>
-              <p class="info-valor">Ter a Sex: 12h–15h | 18h–23h</p>
-              <p class="info-valor">Sáb e Dom: 12h–23h (ininterrupto)</p>
-              <p class="info-valor" style="color: var(--vermelho); font-size: 0.85rem;">Segunda: Fechado</p>
-            </div>
-          </div>
-
-          <div class="redes-sociais reveal" style="margin-top: 2rem;" aria-label="Nossas redes sociais">
-            <a href="#" class="rede-link" aria-label="Instagram @sakurajaponeses">📷</a>
-            <a href="#" class="rede-link" aria-label="Facebook Sakura Japonês">📘</a>
-            <a href="#" class="rede-link" aria-label="WhatsApp">💬</a>
-            <a href="#" class="rede-link" aria-label="TikTok @sakurajaponeses">🎵</a>
-            <a href="#" class="rede-link" aria-label="YouTube Sakura Channel">▶️</a>
-          </div>
-        </aside>
-
-        <!-- FORMULÁRIO -->
-        <div>
-          <form class="form-contato reveal" novalidate aria-label="Formulário de contato">
-            <div class="form-linha">
-              <div class="form-grupo">
-                <label for="nome">Nome completo <span style="color:var(--vermelho)">*</span></label>
-                <input
-                  type="text"
-                  id="nome"
-                  name="nome"
-                  placeholder="Seu nome"
-                  required
-                  autocomplete="name"
-                />
-              </div>
-              <div class="form-grupo">
-                <label for="email">E-mail <span style="color:var(--vermelho)">*</span></label>
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="seu@email.com"
-                  required
-                  autocomplete="email"
-                />
-              </div>
-            </div>
-
-            <div class="form-linha">
-              <div class="form-grupo">
-                <label for="telefone">Telefone</label>
-                <input
-                  type="tel"
-                  id="telefone"
-                  name="telefone"
-                  placeholder="(11) 9 0000-0000"
-                  autocomplete="tel"
-                />
-              </div>
-              <div class="form-grupo">
-                <label for="assunto">Assunto <span style="color:var(--vermelho)">*</span></label>
-                <select id="assunto" name="assunto" required>
-                  <option value="" disabled selected>Selecione...</option>
-                  <option value="reserva">Reserva de Mesa</option>
-                  <option value="evento">Evento Corporativo / Aniversário</option>
-                  <option value="omakase">Menu Omakase</option>
-                  <option value="delivery">Delivery / Sakura em Casa</option>
-                  <option value="parceria">Parceria / Imprensa</option>
-                  <option value="outro">Outro assunto</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-grupo">
-              <label for="pessoas">Número de pessoas</label>
-              <input
-                type="number"
-                id="pessoas"
-                name="pessoas"
-                placeholder="Ex: 4"
-                min="1"
-                max="100"
-              />
-            </div>
-
-            <div class="form-grupo">
-              <label for="mensagem">Descrição <span style="color:var(--vermelho)">*</span></label>
-              <textarea
-                id="mensagem"
-                name="mensagem"
-                placeholder="Conte-nos mais sobre sua visita, pedido especial ou dúvida..."
-                required
-              ></textarea>
-            </div>
-
-            <button type="submit" class="btn-primario" style="width: 100%; padding: 1rem; font-size: 1rem; border-radius: 8px;">
-              Enviar Mensagem
-            </button>
-
-            <div class="form-status" role="alert" aria-live="polite"></div>
-          </form>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- MAPA PLACEHOLDER -->
-    <section class="mapa-secao reveal" aria-label="Localização do restaurante">
-      <div class="mapa-placeholder" role="img" aria-label="Mapa — R. das Cerejeiras, 450, Liberdade, São Paulo">
-        <span aria-hidden="true">🗺️</span>
-        <p>R. das Cerejeiras, 450 — Liberdade, São Paulo</p>
-        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn-secundario" style="font-size: 0.85rem; padding: 0.6rem 1.5rem;">
-          Ver no Google Maps
-        </a>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section style="padding: 3rem 2rem 5rem; max-width: 800px; margin: 0 auto;" aria-labelledby="faq-titulo">
-      <div class="secao-header reveal">
-        <span class="secao-tag">Dúvidas Frequentes</span>
-        <h2 class="secao-titulo" id="faq-titulo">Perguntas <span class="dourado">Frequentes</span></h2>
-        <div class="divider" aria-hidden="true"></div>
-      </div>
-
-      <div style="margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1rem;">
-        <details class="valor-item reveal" style="cursor:pointer;">
-          <summary style="list-style:none; display:flex; justify-content:space-between; align-items:center; font-weight:600; color: var(--branco);">
-            Precisa reservar com antecedência?
-            <span style="color:var(--dourado); font-size:1.3rem;">+</span>
-          </summary>
-          <p style="margin-top:0.8rem; color: var(--cinza); font-size:0.9rem; line-height:1.7;">
-            Para finais de semana e feriados, recomendamos reserva com pelo menos 48h de antecedência. Para o menu Omakase, o ideal é 5 dias antes, pois importamos ingredientes especificamente para o menu.
-          </p>
-        </details>
-
-        <details class="valor-item reveal" style="cursor:pointer;">
-          <summary style="list-style:none; display:flex; justify-content:space-between; align-items:center; font-weight:600; color: var(--branco);">
-            Atende crianças? Tem opções veganas?
-            <span style="color:var(--dourado); font-size:1.3rem;">+</span>
-          </summary>
-          <p style="margin-top:0.8rem; color: var(--cinza); font-size:0.9rem; line-height:1.7;">
-            Sim! Temos cadeirão para bebês e cardápio especial para crianças. Para veganos, temos opções como temaki de cogumelo, edamame, missoshiru e rolls vegetarianos. Avise ao fazer a reserva.
-          </p>
-        </details>
-
-        <details class="valor-item reveal" style="cursor:pointer;">
-          <summary style="list-style:none; display:flex; justify-content:space-between; align-items:center; font-weight:600; color: var(--branco);">
-            Fazem eventos e confraternizações?
-            <span style="color:var(--dourado); font-size:1.3rem;">+</span>
-          </summary>
-          <p style="margin-top:0.8rem; color: var(--cinza); font-size:0.9rem; line-height:1.7;">
-            Sim! Oferecemos espaço exclusivo para grupos de até 40 pessoas. Menu personalizado, decoração temática japonesa e equipe dedicada. Entre em contato pelo formulário para receber uma proposta.
-          </p>
-        </details>
-      </div>
+        <button type="submit" class="btn">Enviar Mensagem</button>
+      </form>
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer>
     <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="../index.html" class="logo">🌸 Sakura <span>Japonês</span></a>
-        <p>Autêntica culinária japonesa preparada com amor e respeito à tradição.</p>
-        <div class="redes-sociais">
-          <a href="#" class="rede-link" aria-label="Instagram">📷</a>
-          <a href="#" class="rede-link" aria-label="Facebook">📘</a>
-          <a href="#" class="rede-link" aria-label="WhatsApp">💬</a>
-          <a href="#" class="rede-link" aria-label="TikTok">🎵</a>
-        </div>
+      <div>
+        <h4>🌸 Sakura Sushi</h4>
+        <p>Restaurante japonês com tradição e sabor desde 2010.</p>
       </div>
       <div>
-        <h3 class="footer-titulo">Navegação</h3>
-        <ul class="footer-links">
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="portfolio.html">Portfólio</a></li>
-          <li><a href="sobre.html">Sobre</a></li>
-          <li><a href="contato.html">Contato</a></li>
-        </ul>
+        <h4>Contato</h4>
+        <a href="tel:+5511999999999">📞 (11) 99999-9999</a>
+        <a href="mailto:contato@sakurasushi.com.br">✉️ contato@sakurasushi.com.br</a>
       </div>
       <div>
-        <h3 class="footer-titulo">Cardápio</h3>
-        <ul class="footer-links">
-          <li><a href="portfolio.html">Sushi & Sashimi</a></li>
-          <li><a href="portfolio.html">Temaki</a></li>
-          <li><a href="portfolio.html">Ramen & Sopas</a></li>
-          <li><a href="portfolio.html">Bebidas</a></li>
-          <li><a href="portfolio.html">Sobremesas</a></li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="footer-titulo">Contato</h3>
-        <div class="footer-contato-info">
-          <div class="footer-contato-item"><span>📍</span><span>R. das Cerejeiras, 450 — Liberdade, SP</span></div>
-          <div class="footer-contato-item"><span>📞</span><span>(11) 3456-7890</span></div>
-          <div class="footer-contato-item"><span>📧</span><span>contato@sakurajaponês.com.br</span></div>
-          <div class="footer-contato-item"><span>🕐</span><span>Ter-Dom: 12h–15h | 18h–23h</span></div>
-        </div>
+        <h4>Redes Sociais</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">WhatsApp</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p class="footer-copy">&copy; 2025 Sakura Japonês. Feito com <span>❤</span> em São Paulo.</p>
-      <div class="footer-bottom-links">
-        <a href="#">Política de Privacidade</a>
-        <a href="#">Termos de Uso</a>
-      </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 Sakura Sushi. Todos os direitos reservados.</p>
     </div>
   </footer>
 
