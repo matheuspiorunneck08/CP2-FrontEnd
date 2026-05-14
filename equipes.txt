@@ -1,16 +1,8 @@
-==================================================
-  SAKURA JAPONÊS — CP2 Front-End
-==================================================
+=== EQUIPE CP2 ===
 
-EQUIPE:
-RM: [SEU_RM_AQUI]        NOME: [SEU_NOME_AQUI]
-RM: [RM_COLEGA_2]        NOME: [NOME_COLEGA_2]
-RM: [RM_COLEGA_3]        NOME: [NOME_COLEGA_3]
+Integrantes:
+- RM______ - (seu nome aqui)
+- RM______ - (nome integrante 2)
+- RM______ - (nome integrante 3)
 
---------------------------------------------------
-LINK GITHUB PAGES:
-https://matheuspiorunneck08.github.io/cp2/
-
---------------------------------------------------
-TEMA: Restaurante Japonês — Sakura Japonês
-==================================================
+Link GitHub Pages: https://matheuspiorunneck08.github.io/cp2/
