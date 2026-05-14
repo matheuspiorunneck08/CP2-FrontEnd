@@ -117,11 +117,55 @@ btnsFiltro.forEach(btn => {
 cards.forEach(card => card.classList.add('visivel'));
 
 // ===== FORMULARIO CONTATO =====
+function validarEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+function marcarErro(input, msg) {
+  input.style.borderColor = '#e74c3c';
+  let err = input.parentElement.querySelector('.campo-erro');
+  if (!err) {
+    err = document.createElement('span');
+    err.className = 'campo-erro';
+    err.style.cssText = 'color:#e74c3c;font-size:0.78rem;margin-top:0.3rem;display:block;';
+    input.parentElement.appendChild(err);
+  }
+  err.textContent = msg;
+}
+
+function limparErro(input) {
+  input.style.borderColor = '';
+  const err = input.parentElement.querySelector('.campo-erro');
+  if (err) err.remove();
+}
+
 const form = document.querySelector('.form-contato');
 form?.addEventListener('submit', (e) => {
   e.preventDefault();
   const status = document.querySelector('.form-status');
   const btn = form.querySelector('button[type="submit"]');
+
+  const nome = form.querySelector('#nome');
+  const email = form.querySelector('#email');
+  const mensagem = form.querySelector('#mensagem');
+  let valido = true;
+
+  if (nome && nome.value.trim().length < 3) {
+    marcarErro(nome, 'Nome deve ter ao menos 3 caracteres.');
+    valido = false;
+  } else if (nome) limparErro(nome);
+
+  if (email && !validarEmail(email.value.trim())) {
+    marcarErro(email, 'E-mail inválido.');
+    valido = false;
+  } else if (email) limparErro(email);
+
+  if (mensagem && mensagem.value.trim().length < 10) {
+    marcarErro(mensagem, 'Descreva sua mensagem (mínimo 10 caracteres).');
+    valido = false;
+  } else if (mensagem) limparErro(mensagem);
+
+  if (!valido) return;
 
   btn.textContent = 'Enviando...';
   btn.disabled = true;
