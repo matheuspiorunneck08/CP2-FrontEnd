@@ -1,3 +1,10 @@
+// ===== TOOLTIP HOVER NOS CARDS =====
+document.querySelectorAll('.card, .portfolio-card').forEach(card => {
+  card.addEventListener('mouseenter', () => {
+    card.style.cursor = 'pointer';
+  });
+});
+
 // ===== NAVBAR SCROLL =====
 const navbar = document.querySelector('.navbar');
 const navToggle = document.querySelector('.nav-toggle');
@@ -231,4 +238,27 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   });
+});
+
+// ===== LAZY LOADING DE IMAGENS =====
+if ('IntersectionObserver' in window) {
+  const lazyImgs = document.querySelectorAll('img[data-src]');
+  const imgObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const img = entry.target;
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+        imgObserver.unobserve(img);
+      }
+    });
+  });
+  lazyImgs.forEach(img => imgObserver.observe(img));
+}
+
+// ===== FEEDBACK VISUAL NO HOVER DOS BOTOES =====
+document.querySelectorAll('.btn-primario, .btn-secundario, .btn-card').forEach(btn => {
+  btn.addEventListener('mousedown', () => btn.style.transform = 'scale(0.97)');
+  btn.addEventListener('mouseup', () => btn.style.transform = '');
+  btn.addEventListener('mouseleave', () => btn.style.transform = '');
 });
